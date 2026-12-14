@@ -1,0 +1,29 @@
+{% extends "layout.html" %}
+{% block body_class %}inner-page{% endblock %}
+{% block content %}
+<article class="content-card">
+  <h2>Research Articles</h2>
+ <p><strong><u>Full length articles:</u></strong></p>
+   <div class="citation-list">
+
+    <!-- ARTICLE 1 -->
+<p class="citation-entry">
+  1) <strong>Arjun Viswa, S</strong>., Santhanakrishnan, B., Ramachandran, AP., Mahaly, M. (2026). Dark side of the development: A review on road mortality of wildlife in the Western Ghats biodiversity hotspot. <em>Journal of Wildlife Science</em>, 3(1): 01–10.
+  <a href="{{ url_for('static', filename='pdfs/research_articles/1.pdf') }}" target="_blank" rel="noopener noreferrer" class="pdf-link">(PDF)</a>
+</p>
+
+<p><strong><u>Abstract publications:</u></strong></p>
+
+<p class="citation-entry">
+  2) Susmita Pandi, S., <strong>Arjun Viswa, S</strong>., Nikshepan, B., Asif, M.D., Narendhar, N., Rampriyan. V.K., S. Sathiskumar, and S. Jayakumar (2023). Abstract No: 46 – Public perception and Knowledge of snakes and snakebite management. ICED- 2023 International Conference on “Environmental Degradation” held on 24 & 25 March 2023.
+  <a href="{{ url_for('static', filename='pdfs/abstract/2.pdf') }}" target="_blank" rel="noopener noreferrer" class="pdf-link">(PDF)</a>
+</p>
+
+<p class="citation-entry">
+  1) <strong>Arjun Viswa, S</strong>., Nikshepan, B., Asif, M.D., Narendhar, N., Rampriyan.V.K., Susmita Pandi., S. Sathiskumar & S. Jayakumar (2023). Abstract No: 41 - Snake Rescue: A Conservation and Mitigation Measure for Human-Snake Conflicts. ICED- 2023 International Conference on “Environmental Degradation,” held on 24 & 25 March 2023.
+  <a href="{{ url_for('static', filename='pdfs/abstract/1.pdf') }}" target="_blank" rel="noopener noreferrer" class="pdf-link">(PDF)</a>
+</p>
+
+  </div>
+</article>
+{% endblock %}

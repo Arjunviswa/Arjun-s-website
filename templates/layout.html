@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>{% block title %}Arjun Viswa{% endblock %}</title>
+
+  <!-- RESPONSIVE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A forest restoration project in the Eastern Ghats of Tamil Nadu" />
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+  <!-- MAIN CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+
+  <!-- FONT AWESOME (FOR SOCIAL MEDIA ICONS) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  {% block head %}{% endblock %}
+</head>
+<body class="{% block body_class %}{% endblock %}">
+
+  <!-- ================= HEADER / NAV ================= -->
+  <header class="wrap">
+    <nav class="topnav">
+
+      <div class="brand">
+        <a href="{{ url_for('index') }}" class="brand-text" style="text-decoration: none;">Arjun's bio</a>
+      </div> 
+
+      <!-- NAV LINKS -->
+      <ul class="nav-links">
+        <li><a href="{{ url_for('about') }}">About Me</a></li>
+        <li><a href="{{ url_for('projects') }}">Research</a></li>
+        <li class="has-dropdown">
+          <a href="{{ url_for('publications') }}">Publications</a>
+          <ul class="submenu">
+            <li><a href="{{ url_for('research_articles') }}">Research Articles</a></li>
+            <li><a href="{{ url_for('proceedings') }}">Proceedings</a></li>
+            <li><a href="{{ url_for('book_chapters') }}">Book Chapters</a></li>
+            <li><a href="{{ url_for('books') }}">Books</a></li>
+            <li><a href="{{ url_for('assessment_report') }}">Assessments & Reports</a></li>
+          </ul>
+        </li>
+        <li><a href="{{ url_for('collabrations') }}">Peoples</a></li>
+        <li class="has-dropdown">
+          <a href="{{ url_for('outreach') }}">Outreach</a>
+          <ul class="submenu">
+            <li><a href="{{ url_for('outreach_media') }}">Media Coverage</a></li>
+            <li><a href="{{ url_for('outreach_training') }}">Workshops & Training</a></li>
+            <li><a href="{{ url_for('outreach_awareness') }}">Conservation Awareness</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="{{ url_for('fieldwork') }}">Field Work</a>
+          <ul class="submenu">
+            <li><a href="{{ url_for('fieldwork_trips') }}">Field Trips</a></li>
+            <li><a href="{{ url_for('fieldwork_gallery') }}">Gallery</a></li>
+            <li><a href="{{ url_for('fieldwork_maps') }}">Geography</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    {% block hero %}{% endblock %}
+  </header>
+
+  <!-- ================= PAGE CONTENT ================= -->
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <!-- ================= HOMEPAGE-ONLY FOOTER SLOT ================= -->
+  {% block footer %}{% endblock %}
+
+  {% block scripts %}{% endblock %}
+</body>
+</html>
